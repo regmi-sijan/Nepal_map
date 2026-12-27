@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+config.json
+data/nepal.db*
+data/*.pbf
+data/*.part
+data/model.json
+
+.DS_Store
+.env
+.env.*

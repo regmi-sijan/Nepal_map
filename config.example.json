@@ -1,0 +1,22 @@
+{
+  "check_every_hours": 3,
+
+  "storage_folder": "",
+  "storage_limit_gb": 10,
+
+  "claude_api_key": "",
+  "claude_model": "claude-haiku-5-5",
+  "ollama_model": "",
+
+  "youtube_api_key": "",
+  "mapillary_token": "",
+  "mastodon_server": "mastodon.social",
+
+  "facebook_token": "",
+  "facebook_pages": [],
+  "instagram_token": "",
+  "instagram_user_id": "",
+  "instagram_hashtags": [],
+
+  "news_feeds": []
+}

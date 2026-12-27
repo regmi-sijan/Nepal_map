@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Streets of Nepal</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M6 2v28h20L13 18h12z' fill='%23c8102e' stroke='%23003893' stroke-width='2.5' stroke-linejoin='round'/></svg>">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side">
+  <header>
+    <button id="home" class="brand" title="Back to all of Nepal"><b>Nepal</b><span lang="ne">नेपाल</span></button>
+    <form id="find" role="search">
+      <input id="q" type="search" placeholder="City, village or road" aria-label="Search the map" autocomplete="off">
+      <ul id="hits" hidden></ul>
+    </form>
+  </header>
+  <div id="view"></div>
+</aside>
+<main>
+  <div id="map"></div>
+  <div id="route" hidden></div>
+  <details id="legend"><summary>Map key</summary>
+    <ul>
+      <li><i style="background:#00806b"></i> Side seen in the last 6 months</li>
+      <li><i style="background:#6bb5a8"></i> Seen in the last 2 years</li>
+      <li><i style="background:#a9b4bd"></i> Older, or no date</li>
+      <li><i class="d" style="background:#8f0019"></i> Can't pass</li>
+      <li><i class="d" style="background:#d95f02"></i> Bad</li>
+      <li><i class="d" style="background:#a88400"></i> Minor</li>
+      <li><i class="q" style="background:#a88400"></i> Construction (square)</li>
+      <li><i class="d o"></i> Hollow: exact spot unknown</li>
+    </ul>
+  </details>
+  <label id="backdrop"><input type="checkbox" checked> OpenStreetMap background</label>
+  <div id="note" role="status" hidden></div>
+  <section id="street" aria-label="Street view" hidden></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
