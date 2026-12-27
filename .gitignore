@@ -9,3 +9,5 @@ data/model.json
 .DS_Store
 .env
 .env.*
+
+/_site/

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Streets of Nepal</title>
+  <link rel="stylesheet" href="./vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Streets of Nepal</h1>
+      <p>Explore districts, municipalities, and roads.</p>
+    </div>
+    <label>Find a place
+      <select id="place" disabled><option value="">Choose a place</option></select>
+    </label>
+    <button id="reset" type="button" disabled>Show all Nepal</button>
+    <a href="https://github.com/regmi-sijan/Nepal_map#readme">Local app and documentation</a>
+  </header>
+  <main id="map" aria-label="Interactive map of Nepal"></main>
+  <p id="status" role="status">Loading the map…</p>
+  <noscript>Enable JavaScript to open the map.</noscript>
+  <script type="module" src="./map.js"></script>
+</body>
+</html>
