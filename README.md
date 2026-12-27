@@ -4,7 +4,7 @@ Streets of Nepal is a locally run map for exploring Nepal's roads, looking throu
 
 ## Open the map online
 
-[Explore Streets of Nepal](https://regmi-sijan.github.io/Nepal_map/) in your browser. The public map shows district and municipality boundaries and starter highways. Choose a place to zoom in, or zoom in for OpenStreetMap street detail. Street photos, road reports, importing files, and source monitoring are available in the local app below.
+[Explore Streets of Nepal](https://regmi-sijan.github.io/Nepal_map/) in your browser. The public map shows district and municipality boundaries and starter highways. Choose a place to zoom in, or zoom in for OpenStreetMap street detail. Use **Find on the map** or click a colored pin to open selected street photos and historical road reports. Photos include credits and licenses. Reports include dates and source links, and pins with approximate locations are labeled. For current conditions, check the relevant authorities. The public map updates when the curated files in `pages/street-photos.json` or `pages/road-reports.json` change. Use the local app below for personal imports and automatic source monitoring.
 
 The Pages workflow rebuilds the public map from the bundled starter data when changes reach `main`. To preview that build locally:
 

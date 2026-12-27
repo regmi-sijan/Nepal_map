@@ -11,15 +11,19 @@
   <header>
     <div>
       <h1>Streets of Nepal</h1>
-      <p>Explore districts, municipalities, and roads.</p>
+      <p>Explore roads, street photos, and past road reports.</p>
     </div>
-    <label>Find a place
+    <label>Find on the map
       <select id="place" disabled><option value="">Choose a place</option></select>
     </label>
     <button id="reset" type="button" disabled>Show all Nepal</button>
     <a href="https://github.com/regmi-sijan/Nepal_map#readme">Local app and documentation</a>
   </header>
   <main id="map" aria-label="Interactive map of Nepal"></main>
+<footer class="map-key" aria-label="Map key">
+  <span class="photo-key">Street photo</span>
+  <span class="report-key">Historical road report</span>
+</footer>
   <p id="status" role="status">Loading the map…</p>
   <noscript>Enable JavaScript to open the map.</noscript>
   <script type="module" src="./map.js"></script>
